@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T16:37:32.057237+00:00",
-  "expires_at": "2026-12-05T18:07:32.057237+00:00",
+  "generated_at": "2026-12-05T22:51:51.170184+00:00",
+  "expires_at": "2026-12-06T00:21:51.170184+00:00",
   "prediction_status": "available",
   "build": {
     "commit": "8e6b21f0630df3ff9a81477fd069876fcdc9b0c5",
-    "run_id": "47543025444"
+    "run_id": "47579165581"
   },
   "models": [
     {
@@ -41,7 +41,7 @@
   ],
   "matches": [
     {
-      "source_match_id": "186918",
+      "source_match_id": "186920",
       "tour": "WTA",
       "regime": "wta125",
       "tournament": "Quito Open",
@@ -49,10 +49,10 @@
       "best_of": 3,
       "deciding_tiebreak_target": 7,
       "surface": "Clay",
-      "name_a": "Anastasia Zolotareva",
+      "name_a": "Ipek Oz",
       "name_b": "Darja Semenistaja",
-      "starts_at": "2026-12-05T17:00:00+00:00",
-      "round": "Semifinal",
+      "starts_at": "2026-12-06T16:00:00+00:00",
+      "round": "Final",
       "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
       "surface_source": "https://www.tennis.com/tournaments/wta-125k-quito-ecuador",
       "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
@@ -63,24 +63,24 @@
         },
         "challenger": {
           "status": "ok",
-          "p_a": 0.3711924949749909,
-          "p_b": 0.628807505025009,
+          "p_a": 0.31379159459905803,
+          "p_b": 0.686208405400942,
           "model_id": "WTA_SR02_CORE_OBSERVED",
           "state_date": "2026-09-26",
           "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b",
           "research_only": true,
           "explanation": {
-            "serve_a": 0.5084806996036089,
-            "serve_b": 0.5329601845097128,
-            "minimum_points": 5600,
-            "raw_serve_a": 0.5044807797226355,
-            "raw_serve_b": 0.5369412284666136,
+            "serve_a": 0.5241591361432072,
+            "serve_b": 0.5604958556045975,
+            "minimum_points": 8324,
+            "raw_serve_a": 0.518197400158306,
+            "raw_serve_b": 0.566372174056586,
             "calibration_scale": 0.7540185601505588,
             "form_beta": 0,
-            "a_global_serve": 0.10602602478617683,
-            "a_surface_serve": 0.0452914322290108,
-            "a_global_return": 0.1618246665564935,
-            "a_surface_return": 0.05476477867924731,
+            "a_global_serve": 0.1853252850346276,
+            "a_surface_serve": 0.02089033805311687,
+            "a_global_return": 0.06940555122396928,
+            "a_surface_return": 0.028153764789580416,
             "b_global_serve": 0.19170406436561335,
             "b_surface_serve": 0.05052528144019597,
             "b_global_return": 0.19445314137471284,
@@ -90,24 +90,24 @@
         },
         "experimental": {
           "status": "ok",
-          "p_a": 0.2792288734109503,
-          "p_b": 0.7207711265890497,
+          "p_a": 0.2043270681663611,
+          "p_b": 0.7956729318336389,
           "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1",
           "state_date": "2026-10-10",
           "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f",
           "research_only": true,
           "explanation": {
-            "baseline_p_a": 0.2797761313404582,
-            "dynamic_change_pp": -0.05472579295078828,
-            "serve_a": 0.4948870996727528,
-            "serve_b": 0.5537716907591107,
-            "elo_weight": 0.4107116883116883,
-            "a_serve_logit_shift": -0.00027817599829959254,
-            "a_return_logit_shift": -0.0006074157272467788,
+            "baseline_p_a": 0.20455460582542823,
+            "dynamic_change_pp": -0.022753765906713408,
+            "serve_a": 0.5017265611026227,
+            "serve_b": 0.5694262215060052,
+            "elo_weight": 0.3761136264581464,
+            "a_serve_logit_shift": -0.00038060813559930555,
+            "a_return_logit_shift": 0.0000516115164905493,
             "b_serve_logit_shift": -0.0003711516328139435,
             "b_return_logit_shift": 0.0004350899176441122,
-            "a_effective_serve_points": 164.83111969514562,
-            "a_effective_return_points": 165.36195165510915,
+            "a_effective_serve_points": 63.64597543778137,
+            "a_effective_return_points": 64.29326552004991,
             "b_effective_serve_points": 281.4542535843551,
             "b_effective_return_points": 286.6095267687918
           },
@@ -115,21 +115,21 @@
             "version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1",
             "status": "research_only",
             "registered_prediction_unchanged": true,
-            "baseline_p_a": 0.2792288734109503,
+            "baseline_p_a": 0.2043270681663611,
             "candidate_delta_pp": null,
             "uncalibrated_diagnostic_only": true,
             "observed_feature_measures": {
               "surface": {
-                "a": 0.49595933,
+                "a": 0.48450443,
                 "b": 0.50301671,
-                "effective_n": 1351,
+                "effective_n": 2010,
                 "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
                 "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
               },
               "style": {
-                "a": 0.04570885,
+                "a": 0.1100499,
                 "b": 0.08265231,
-                "effective_n": 1414,
+                "effective_n": 3366,
                 "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
                 "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
               }
@@ -146,20 +146,20 @@
               "weather": "MISSING_OR_UNVERIFIED",
               "physical": "MISSING_OR_UNVERIFIED"
             },
-            "evidence_digest": "4d58295312ce2de0efe2b1e229fae8fa8ca5448281c9485a87539a6934f6032b",
+            "evidence_digest": "acf880a60e42fb762fee3650c871607948a0ee678866d6e4caff7bfdb81757be",
             "eligible_for_promotion": false,
             "court_enclosure": "Outdoor",
             "history_readiness": {
               "status": "HISTORICAL_DATE_PROXY_21D_EMBARGO",
               "archive_sources": 8,
-              "player_a_archive_matches": 20,
+              "player_a_archive_matches": 47,
               "player_b_archive_matches": 153,
               "surface_point_strength": {
-                "a": 0.496,
+                "a": 0.4845,
                 "b": 0.503
               },
               "serve_reliance_style_proxy": {
-                "a": 0.0457,
+                "a": 0.11,
                 "b": 0.0827
               },
               "h2h_completed_archive_matches": 0
@@ -185,22 +185,22 @@
       },
       "wta_blend_shadow": {
         "status": "ok",
-        "p_a": 0.357389937953316,
-        "p_b": 0.642610062046684,
+        "p_a": 0.23465425578979687,
+        "p_b": 0.7653457442102032,
         "model_id": "WTA_CHAMPION_SRELO_1_0",
         "state_date": "2026-10-05",
         "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a",
         "research_only": true,
         "explanation": {
-          "serve_a": 0.5015133474786032,
-          "serve_b": 0.5398912491172781,
-          "minimum_points": 5600,
-          "sr_p_a": 0.3032185939785208,
-          "elo_p_a": 0.4449471168487968,
-          "elo_weight": 0.382219068383138,
-          "rating_a": 1811.637862346518,
+          "serve_a": 0.5136328848350497,
+          "serve_b": 0.5708552737546561,
+          "minimum_points": 8324,
+          "sr_p_a": 0.2225823756172989,
+          "elo_p_a": 0.2551582423471805,
+          "elo_weight": 0.37057740543322054,
+          "rating_a": 1663.9464829396088,
           "rating_b": 1850.0482487030763,
-          "without_current_form_p_a": 0.3613073036362347
+          "without_current_form_p_a": 0.24039520209513485
         },
         "v2_readiness": null,
         "role": "SHADOW",
@@ -213,8 +213,8 @@
         "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
         "research_only": true,
         "model_id": "WTA_SR02_CORE_OBSERVED",
-        "p_a": 0.3711924949749909,
-        "p_b": 0.628807505025009,
+        "p_a": 0.31379159459905803,
+        "p_b": 0.686208405400942,
         "reason": null
       },
       "court_enclosure": "Outdoor",
@@ -222,16 +222,18 @@
         "status": "partial",
         "pick": "Darja Semenistaja",
         "side": "b",
-        "mean_available_probability": 0.674789,
-        "opponent_probability": 0.325211,
-        "model_spread_pp": 9.196,
+        "mean_available_probability": 0.740941,
+        "opponent_probability": 0.259059,
+        "model_spread_pp": 10.946,
         "missing_models": [
           "champion"
         ],
         "flags": [
-          "INCOMPLETE_MODEL_COVERAGE"
+          "INCOMPLETE_MODEL_COVERAGE",
+          "HIGH_PROBABILITY_SPREAD"
         ],
         "reasons": [
+          "Model probabilities differ by at least 10 percentage points.",
           "One or more models did not return a valid prediction."
         ],
         "recommendation": "review"
@@ -243,122 +245,151 @@
       {
         "url": "https://www.tennis.com/?date=2026-12-05",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.435861+00:00",
-        "sha256": "7ab149fee7804c376779517d9fb502933b274059dc9b74042ba275aeaf5ef711",
+        "fetched_at": "2026-12-05T22:51:50.439183+00:00",
+        "sha256": "f4cbdbe2dbb1184324ec95a9bfc33e0797f185a679ffa5ee8a154995f026ec32",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/?date=2026-12-06",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.517239+00:00",
-        "sha256": "91752032ec5d76736128838a39e893d61bcd81a14ae24aae773cd9e07bc4da34",
+        "fetched_at": "2026-12-05T22:51:50.518537+00:00",
+        "sha256": "eb72107619c6e2527ba7258ddd262012b882752da0227c14061493dff3e46360",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.581466+00:00",
+        "fetched_at": "2026-12-05T22:51:50.577892+00:00",
         "sha256": "0e7c19d098eebb002b30178d3114f55bcc5ad82c6c57cc8c6914216584cfe902",
         "provider": "Tennis.com"
       },
       {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-charlottesville-usa-2",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-05T22:51:50.651641+00:00"
+      },
+      {
         "url": "https://www.tennis.com/tournaments/atp-challenger-chisinau-indoors-moldova",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.655321+00:00",
-        "sha256": "3a4dab76bff8db4e238edbed26cb3837626a57d85dab83fb697efb289581a59e",
+        "fetched_at": "2026-12-05T22:51:50.653177+00:00",
+        "sha256": "268d425487e061f59177ab0ad778665f7556bc94f8969cf9565a956e951231de",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/atp-challenger-hersonissos-5-greece",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.666540+00:00",
-        "sha256": "41a91a23721052ca7a7ac6a9899eec25defb5df912cb663e5b350162ebc2894e",
+        "fetched_at": "2026-12-05T22:51:50.638191+00:00",
+        "sha256": "c77dec805e95176c6f70679777c2eed8b284c6a0c73e5fe7df13592bececcbe2",
         "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-la-paz-bolivia",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-05T22:51:50.669036+00:00"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-monastir-3-tunisia",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-05T22:51:50.717470+00:00"
       },
       {
         "url": "https://www.tennis.com/tournaments/atp-challenger-soma-bay-2-egypt",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.641439+00:00",
-        "sha256": "a2591b5ab0114f4c60052899cc782a3c59e66b04751425f3576faa098e61968e",
+        "fetched_at": "2026-12-05T22:51:50.728644+00:00",
+        "sha256": "7c1673be310ee5a57b781c11c57247b34719aa271845e5839b2af0895add38a7",
         "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-trnava-2-slovakia",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-05T22:51:50.742159+00:00"
       },
       {
         "url": "https://www.tennis.com/tournaments/atp-challenger-trnava-slovakia",
         "provider": "Tennis.com metadata",
         "status": "unavailable",
-        "fetched_at": "2026-12-05T16:37:31.653807+00:00"
+        "fetched_at": "2026-12-05T22:51:50.727203+00:00"
       },
       {
         "url": "https://www.tennis.com/tournaments/bangkok-open-3",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.731941+00:00",
-        "sha256": "89cf2fd913fe69bf49832309b52f260325ad26ad944920956885e008c25b8e14",
+        "fetched_at": "2026-12-05T22:51:50.788749+00:00",
+        "sha256": "07f0706a29f2f23d6aa30675a582f9fb1d87de328b400ba8e19899e15a7f01fa",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/bogota-los-lagartos",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.723361+00:00",
-        "sha256": "6751c5e3da828cc35ff531f3aa375b0338c84d260245b9eb8bef9b6e88217bb7",
+        "fetched_at": "2026-12-05T22:51:50.807335+00:00",
+        "sha256": "6a87c2c9abdc97de5326ee56826dd0da24b7b1d305233fe2baa6428c87629165",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/challenger-dove-mencare-temuco",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.745313+00:00",
-        "sha256": "6a336e6cd09c2c50bcb7bcd5a30f6f26c5d1d5d82cc320094468b51413020ff6",
+        "fetched_at": "2026-12-05T22:51:50.801256+00:00",
+        "sha256": "7abf64aee44a1f1b4e6336991e1ba465ca060b853e46c7429427967a385b1c3c",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/open-in-arte-angers-loire",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.737561+00:00",
-        "sha256": "2415b31ff2c112b6ac50cfd04c89d3964c247cfa0a2f16f2d6017bef1a9cafe7",
+        "fetched_at": "2026-12-05T22:51:50.819994+00:00",
+        "sha256": "488ef618c1b91d0bda0740f609e4aeea82291a71c4ad4ec41fcd70a03bc9bb6f",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/wta-125k-quito-ecuador",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.801471+00:00",
-        "sha256": "ac3c066062fb02b79408b5ee9ff6ca2a1016504e6e9164c539a312f996ebf03b",
+        "fetched_at": "2026-12-05T22:51:50.864677+00:00",
+        "sha256": "2bb2d6d2e816a04a081f1c96c4de40e648c77969235aae4c3aea2d386fa3f7ab",
         "provider": "Tennis.com"
       },
       {
         "url": "https://www.tennis.com/tournaments/wta-125k-quito-ecuador-women-doubles",
         "provider": "Tennis.com metadata",
         "status": "unavailable",
-        "fetched_at": "2026-12-05T16:37:31.812345+00:00"
+        "fetched_at": "2026-12-05T22:51:50.879771+00:00"
       },
       {
         "tour": "ATP",
         "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261205",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.924426+00:00",
-        "sha256": "ac8a87603f88d39e4f57a5cdc76afa3c764ca0acbd5293668879cfae0c311f1f"
+        "fetched_at": "2026-12-05T22:51:51.004233+00:00",
+        "sha256": "34e9ad3ba3505ccdfccd18dafc13bf9ba4affebb791bf527be947bb172399541"
       },
       {
         "tour": "ATP",
         "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261206",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.993323+00:00",
-        "sha256": "ac8a87603f88d39e4f57a5cdc76afa3c764ca0acbd5293668879cfae0c311f1f"
+        "fetched_at": "2026-12-05T22:51:50.991517+00:00",
+        "sha256": "34e9ad3ba3505ccdfccd18dafc13bf9ba4affebb791bf527be947bb172399541"
       },
       {
         "tour": "WTA",
         "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261205",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:31.923425+00:00",
-        "sha256": "959a51d738b40737a2101c5efb77986b05b44ac33eab4cfd6ddfd440bb426bcc"
+        "fetched_at": "2026-12-05T22:51:51.169080+00:00",
+        "sha256": "479778191c105db3366f20a1d5b6b621d3b73779d320525900920772d721f20e"
       },
       {
         "tour": "WTA",
         "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261206",
         "status": "ok",
-        "fetched_at": "2026-12-05T16:37:32.056228+00:00",
-        "sha256": "959a51d738b40737a2101c5efb77986b05b44ac33eab4cfd6ddfd440bb426bcc"
+        "fetched_at": "2026-12-05T22:51:50.995214+00:00",
+        "sha256": "479778191c105db3366f20a1d5b6b621d3b73779d320525900920772d721f20e"
       }
     ],
     "unknown_tournaments": [
+      "Open Angers Loire Trélazé",
+      "atp-challenger-charlottesville-usa-2",
+      "atp-challenger-la-paz-bolivia",
+      "atp-challenger-monastir-3-tunisia",
+      "atp-challenger-trnava-2-slovakia",
       "atp-challenger-trnava-slovakia",
       "wta-125k-quito-ecuador-women-doubles"
     ],
