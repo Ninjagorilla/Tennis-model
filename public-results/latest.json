@@ -1,1 +1,930 @@
-{"schema_version": 2, "generated_at": "2026-12-14T05:42:53.593660+00:00", "expires_at": "2026-12-14T07:12:53.593660+00:00", "prediction_status": "available", "build": {"commit": "8e6b21f0630df3ff9a81477fd069876fcdc9b0c5", "run_id": "49221394124"}, "models": [{"id": "champion", "name": "SR-Elo 1.0", "preflight": {"passed": 4, "total": 4}, "cloud_status": "verified", "predictions": 0}, {"id": "challenger", "name": "SR-GLM 0.2", "preflight": {"passed": 4, "total": 4}, "cloud_status": "verified", "predictions": 5}, {"id": "experimental", "name": "Matchup Intelligence V2 (v3.4-A baseline)", "preflight": {"passed": 4, "total": 4}, "cloud_status": "verified", "predictions": 4}], "matches": [{"source_match_id": "187591", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Aneta Laboutkova", "name_b": "Lisa Pigato", "starts_at": "2026-12-14T16:30:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "ok", "p_a": 0.22803412773331283, "p_b": 0.7719658722666871, "model_id": "WTA_SR02_CORE_OBSERVED", "state_date": "2026-09-26", "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b", "research_only": true, "explanation": {"serve_a": 0.503379741603228, "serve_b": 0.559056718513791, "minimum_points": 1715.0, "raw_serve_a": 0.4942532050892469, "raw_serve_b": 0.5680358766258068, "calibration_scale": 0.7540185601505588, "form_beta": 0.0, "a_global_serve": 0.08759939313284638, "a_surface_serve": -0.017867133585271675, "a_global_return": 0.11392204209637102, "a_surface_return": 0.01800401067772504, "b_global_serve": 0.21354992065940037, "b_surface_serve": -0.00979679219116972, "b_global_return": 0.2628070921131126, "b_surface_return": 0.03192832643521665}, "v2_readiness": null}, "experimental": {"status": "ok", "p_a": 0.47502226542511367, "p_b": 0.5249777345748863, "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1", "state_date": "2026-10-10", "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f", "research_only": true, "explanation": {"baseline_p_a": 0.47532835094229414, "dynamic_change_pp": -0.03060855171804766, "serve_a": 0.5579159287416859, "serve_b": 0.5681580675871589, "elo_weight": 0.566039455782313, "a_serve_logit_shift": 4.775240371876136e-07, "a_return_logit_shift": 4.88225734492335e-07, "b_serve_logit_shift": 0.0006315199342248121, "b_return_logit_shift": -7.914834100694831e-05, "a_effective_serve_points": 4.998361059512408, "a_effective_return_points": 5.113265911455223, "b_effective_serve_points": 103.29169467644901, "b_effective_return_points": 95.23653502679828}, "v2_readiness": {"version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1", "status": "research_only", "registered_prediction_unchanged": true, "baseline_p_a": 0.47502226542511367, "candidate_delta_pp": null, "uncalibrated_diagnostic_only": true, "observed_feature_measures": {"surface": {"a": 0.48947436, "b": 0.4335772, "effective_n": 49, "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b", "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"}, "style": {"a": 0.14748805, "b": 0.0784002, "effective_n": 87, "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b", "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"}}, "verified_features": ["style", "surface"], "missing_features": {"indoor": "MISSING_OR_UNVERIFIED", "h2h": "MISSING_OR_UNVERIFIED", "fatigue": "MISSING_OR_UNVERIFIED", "injury": "MISSING_OR_UNVERIFIED", "weather": "MISSING_OR_UNVERIFIED", "physical": "MISSING_OR_UNVERIFIED"}, "evidence_digest": "35d353d041167c1cd4b5cf80940ed9dd892b81a10b569eb1c07f824a9acc5e0a", "eligible_for_promotion": false, "court_enclosure": "Outdoor", "history_readiness": {"status": "HISTORICAL_DATE_PROXY_21D_EMBARGO", "archive_sources": 8, "player_a_archive_matches": 1, "player_b_archive_matches": 24, "surface_point_strength": {"a": 0.4895, "b": 0.4336}, "serve_reliance_style_proxy": {"a": 0.1475, "b": 0.0784}, "h2h_completed_archive_matches": 0}, "physical_traits": {"status": "DESCRIPTIVE_NOT_PREDICTIVE", "players": {"a": {"handedness": "L", "height_cm": null, "archive_observations": 111}, "b": {"handedness": "R", "height_cm": null, "archive_observations": 187}}, "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"}}}}, "wta_blend_shadow": {"status": "ok", "p_a": 0.20322360130380407, "p_b": 0.796776398696196, "model_id": "WTA_CHAMPION_SRELO_1_0", "state_date": "2026-10-05", "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a", "research_only": true, "explanation": {"serve_a": 0.4890261867386782, "serve_b": 0.5731601174007268, "minimum_points": 1715.0, "sr_p_a": 0.13032561627510703, "elo_p_a": 0.2962896655715757, "elo_weight": 0.43923961446901055, "rating_a": 1610.8686266315158, "rating_b": 1761.1395967041256, "without_current_form_p_a": 0.2032236013038038}, "v2_readiness": null, "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "SR_CHALLENGER_RESEARCH", "status": "ok", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": "WTA_SR02_CORE_OBSERVED", "p_a": 0.22803412773331283, "p_b": 0.7719658722666871, "reason": null}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "partial", "pick": "Lisa Pigato", "side": "b", "mean_available_probability": 0.648472, "opponent_probability": 0.351528, "model_spread_pp": 24.699, "missing_models": ["champion"], "flags": ["INCOMPLETE_MODEL_COVERAGE", "HIGH_PROBABILITY_SPREAD"], "reasons": ["Model probabilities differ by at least 10 percentage points.", "One or more models did not return a valid prediction."], "recommendation": "review"}}, {"source_match_id": "187597", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Liv Boulard", "name_b": "Mariam Bolkvadze", "starts_at": "2026-12-14T15:00:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "ok", "p_a": 0.14711753921277104, "p_b": 0.852882460787229, "model_id": "WTA_SR02_CORE_OBSERVED", "state_date": "2026-09-26", "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b", "research_only": true, "explanation": {"serve_a": 0.48807070400182323, "serve_b": 0.5664276533065199, "minimum_points": 948.0, "raw_serve_a": 0.47524281121907, "raw_serve_b": 0.5790011237710287, "calibration_scale": 0.7540185601505588, "form_beta": 0.0, "a_global_serve": 0.012110660747653027, "a_surface_serve": -0.012454627637035136, "a_global_return": -0.03493135522757238, "a_surface_return": -0.0023282410907046447, "b_global_serve": 0.03142146216409181, "b_surface_serve": 0.04797822852699919, "b_global_return": 0.22720955470575838, "b_surface_return": 0.07357124856703946}, "v2_readiness": null}, "experimental": {"status": "unavailable", "reason": "INSUFFICIENT_PLAYER_HISTORY"}}, "wta_blend_shadow": {"status": "ok", "p_a": 0.08897176744111855, "p_b": 0.9110282325588814, "model_id": "WTA_CHAMPION_SRELO_1_0", "state_date": "2026-10-05", "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a", "research_only": true, "explanation": {"serve_a": 0.46790765482731067, "serve_b": 0.5861593170327843, "minimum_points": 948.0, "sr_p_a": 0.0571604778786224, "elo_p_a": 0.1237976572502624, "elo_weight": 0.47738049332914284, "rating_a": 1452.9986183324927, "rating_b": 1792.9554118834578, "without_current_form_p_a": 0.08897176744111848}, "v2_readiness": null, "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "SR_CHALLENGER_RESEARCH", "status": "ok", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": "WTA_SR02_CORE_OBSERVED", "p_a": 0.14711753921277104, "p_b": 0.852882460787229, "reason": null}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "partial", "pick": "Mariam Bolkvadze", "side": "b", "mean_available_probability": 0.852882, "opponent_probability": 0.147118, "model_spread_pp": 0.0, "missing_models": ["champion", "experimental"], "flags": ["INCOMPLETE_MODEL_COVERAGE"], "reasons": ["One or more models did not return a valid prediction."], "recommendation": "review"}}, {"source_match_id": "187600", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Maria Timofeeva", "name_b": "Emma Lene", "starts_at": "2026-12-14T10:30:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "ok", "p_a": 0.7864536241209227, "p_b": 0.21354637587907732, "model_id": "WTA_SR02_CORE_OBSERVED", "state_date": "2026-09-26", "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b", "research_only": true, "explanation": {"serve_a": 0.5878637427248876, "serve_b": 0.5279629353241353, "minimum_points": 2687.0, "raw_serve_a": 0.5974390955003123, "raw_serve_b": 0.5180680800042351, "calibration_scale": 0.7540185601505588, "form_beta": 0.0, "a_global_serve": 0.20766957134477204, "a_surface_serve": 0.025689338594924196, "a_global_return": 0.28905684945908566, "a_surface_return": 0.013308386828661431, "b_global_serve": 0.1644019028059709, "b_surface_serve": 0.008252169376953538, "b_global_return": 0.052153407454363025, "b_surface_return": -0.011585475913702419}, "v2_readiness": null}, "experimental": {"status": "ok", "p_a": 0.7052299676113714, "p_b": 0.29477003238862864, "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1", "state_date": "2026-10-10", "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f", "research_only": true, "explanation": {"baseline_p_a": 0.7041711990700739, "dynamic_change_pp": 0.10587685412974945, "serve_a": 0.5809286224325455, "serve_b": 0.5111351584001979, "elo_weight": 0.5192661735036987, "a_serve_logit_shift": 0.001289749695204763, "a_return_logit_shift": 0.001296041275564386, "b_serve_logit_shift": -2.862430542423883e-10, "b_return_logit_shift": -8.114360599205977e-10, "a_effective_serve_points": 93.73129928263543, "a_effective_return_points": 100.21032271634489, "b_effective_serve_points": 0.15010382422108837, "b_effective_return_points": 0.12778775581273613}, "v2_readiness": {"version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1", "status": "research_only", "registered_prediction_unchanged": true, "baseline_p_a": 0.7052299676113714, "candidate_delta_pp": null, "uncalibrated_diagnostic_only": true, "observed_feature_measures": {"style": {"a": 0.08609668, "b": 0.10547982, "effective_n": 239, "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b", "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"}}, "verified_features": ["style"], "missing_features": {"surface": "MISSING_OR_UNVERIFIED", "indoor": "MISSING_OR_UNVERIFIED", "h2h": "MISSING_OR_UNVERIFIED", "fatigue": "MISSING_OR_UNVERIFIED", "injury": "MISSING_OR_UNVERIFIED", "weather": "MISSING_OR_UNVERIFIED", "physical": "MISSING_OR_UNVERIFIED"}, "evidence_digest": "3ab37cda27809d5583ee1c3f457fc91c2f4aa719ccf9fee11477041f7598e8df", "eligible_for_promotion": false, "court_enclosure": "Outdoor", "history_readiness": {"status": "HISTORICAL_DATE_PROXY_21D_EMBARGO", "archive_sources": 8, "player_a_archive_matches": 97, "player_b_archive_matches": 3, "serve_reliance_style_proxy": {"a": 0.0861, "b": 0.1055}, "h2h_completed_archive_matches": 0}, "physical_traits": {"status": "DESCRIPTIVE_NOT_PREDICTIVE", "players": {"a": {"handedness": "R", "height_cm": null, "archive_observations": 185}, "b": {"handedness": "R", "height_cm": null, "archive_observations": 156}}, "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"}}}}, "wta_blend_shadow": {"status": "ok", "p_a": 0.839953252032047, "p_b": 0.16004674796795304, "model_id": "WTA_CHAMPION_SRELO_1_0", "state_date": "2026-10-05", "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a", "research_only": true, "explanation": {"serve_a": 0.6025409604583686, "serve_b": 0.5127587258757896, "minimum_points": 2687.0, "sr_p_a": 0.8827382471563208, "elo_p_a": 0.779318448844663, "elo_weight": 0.41370217137090215, "rating_a": 1863.3285924752754, "rating_b": 1644.1490206698227, "without_current_form_p_a": 0.8410371946362912}, "v2_readiness": null, "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "SR_CHALLENGER_RESEARCH", "status": "ok", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": "WTA_SR02_CORE_OBSERVED", "p_a": 0.7864536241209227, "p_b": 0.21354637587907732, "reason": null}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "partial", "pick": "Maria Timofeeva", "side": "a", "mean_available_probability": 0.745842, "opponent_probability": 0.254158, "model_spread_pp": 8.122, "missing_models": ["champion"], "flags": ["INCOMPLETE_MODEL_COVERAGE"], "reasons": ["One or more models did not return a valid prediction."], "recommendation": "review"}}, {"source_match_id": "187601", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Jenny Lim", "name_b": "Lucrezia Stefanini", "starts_at": "2026-12-14T12:00:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "ok", "p_a": 0.42156945392409867, "p_b": 0.5784305460759014, "model_id": "WTA_SR02_CORE_OBSERVED", "state_date": "2026-09-26", "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b", "research_only": true, "explanation": {"serve_a": 0.5165921516593451, "serve_b": 0.5313358293970918, "minimum_points": 3980.0, "raw_serve_a": 0.5141838307968287, "raw_serve_b": 0.5337362260487322, "calibration_scale": 0.7540185601505588, "form_beta": 0.0, "a_global_serve": 0.1450748364101803, "a_surface_serve": 0.0314120662619889, "a_global_return": 0.08738550505810362, "a_surface_return": 0.026260379319373868, "b_global_serve": 0.009419066686071963, "b_surface_serve": 0.03736209633988026, "b_global_return": 0.27617448508841463, "b_surface_return": 0.04557683533647316}, "v2_readiness": null}, "experimental": {"status": "ok", "p_a": 0.3827919338465958, "p_b": 0.6172080661534042, "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1", "state_date": "2026-10-10", "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f", "research_only": true, "explanation": {"baseline_p_a": 0.38061373584544933, "dynamic_change_pp": 0.2178198001146492, "serve_a": 0.4970123939399933, "serve_b": 0.5451226526082474, "elo_weight": 0.5180847027388109, "a_serve_logit_shift": -2.8435770097388854e-08, "a_return_logit_shift": -6.318171099775622e-07, "b_serve_logit_shift": -0.0028103081668624293, "b_return_logit_shift": -0.0014048411541676526, "a_effective_serve_points": 1.8387437619155946, "a_effective_return_points": 1.6809498027155672, "b_effective_serve_points": 147.94912473754093, "b_effective_return_points": 133.2928374884086}, "v2_readiness": {"version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1", "status": "research_only", "registered_prediction_unchanged": true, "baseline_p_a": 0.3827919338465958, "candidate_delta_pp": null, "uncalibrated_diagnostic_only": true, "observed_feature_measures": {"style": {"a": 0.10863052, "b": 0.038306, "effective_n": 230, "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b", "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"}}, "verified_features": ["style"], "missing_features": {"surface": "MISSING_OR_UNVERIFIED", "indoor": "MISSING_OR_UNVERIFIED", "h2h": "MISSING_OR_UNVERIFIED", "fatigue": "MISSING_OR_UNVERIFIED", "injury": "MISSING_OR_UNVERIFIED", "weather": "MISSING_OR_UNVERIFIED", "physical": "MISSING_OR_UNVERIFIED"}, "evidence_digest": "694bd1c8b0bb142eec7c7cadddc8275f810e2b6af9bf0daf877e67cdf4f06273", "eligible_for_promotion": false, "court_enclosure": "Outdoor", "history_readiness": {"status": "HISTORICAL_DATE_PROXY_21D_EMBARGO", "archive_sources": 8, "player_a_archive_matches": 4, "player_b_archive_matches": 126, "serve_reliance_style_proxy": {"a": 0.1086, "b": 0.0383}, "h2h_completed_archive_matches": 0}, "physical_traits": {"status": "DESCRIPTIVE_NOT_PREDICTIVE", "players": {"a": {"handedness": null, "height_cm": null, "archive_observations": 0}, "b": {"handedness": "R", "height_cm": null, "archive_observations": 208}}, "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"}}}}, "wta_blend_shadow": {"status": "ok", "p_a": 0.4106271732359593, "p_b": 0.5893728267640407, "model_id": "WTA_CHAMPION_SRELO_1_0", "state_date": "2026-10-05", "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a", "research_only": true, "explanation": {"serve_a": 0.5127053138368766, "serve_b": 0.5352087796874696, "minimum_points": 3980.0, "sr_p_a": 0.38132694747705187, "elo_p_a": 0.4554706131311979, "elo_weight": 0.3951817798648173, "rating_a": 1683.4166086747102, "rating_b": 1714.4409930232587, "without_current_form_p_a": 0.41123567288171237}, "v2_readiness": null, "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "SR_CHALLENGER_RESEARCH", "status": "ok", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": "WTA_SR02_CORE_OBSERVED", "p_a": 0.42156945392409867, "p_b": 0.5784305460759014, "reason": null}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "partial", "pick": "Lucrezia Stefanini", "side": "b", "mean_available_probability": 0.597819, "opponent_probability": 0.402181, "model_spread_pp": 3.878, "missing_models": ["champion"], "flags": ["INCOMPLETE_MODEL_COVERAGE", "FRAGILE_FAVORITE"], "reasons": ["The mean probability is below 60%, so the opponent has substantial modeled upset probability.", "One or more models did not return a valid prediction."], "recommendation": "review"}}, {"source_match_id": "187602", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Aneta Kucmova", "name_b": "Berfu Cengiz", "starts_at": "2026-12-14T18:00:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "unavailable", "reason": "PLAYER_HISTORY_MISSING"}, "experimental": {"status": "unavailable", "reason": "PLAYER_NOT_FOUND_IN_DATASET"}}, "wta_blend_shadow": {"status": "unavailable", "reason": "PLAYER_HISTORY_MISSING", "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "NO_FORECAST", "status": "unavailable", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": null, "p_a": null, "p_b": null, "reason": "PLAYER_HISTORY_MISSING"}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "unavailable", "missing_models": ["champion", "challenger", "experimental"], "flags": ["NO_MODEL_PROBABILITIES"], "recommendation": "withhold"}}, {"source_match_id": "187603", "tour": "WTA", "regime": "wta125", "tournament": "Open BLS de Limoges", "tournament_key": "limoges", "best_of": 3, "deciding_tiebreak_target": 7, "surface": "Hard", "name_a": "Joanna Garland", "name_b": "Lucie Nguyen Tan", "starts_at": "2026-12-14T13:30:00+00:00", "round": "Round 1", "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard", "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges", "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game", "results": {"champion": {"status": "unavailable", "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"}, "challenger": {"status": "ok", "p_a": 0.7855641477576296, "p_b": 0.21443585224237038, "model_id": "WTA_SR02_CORE_OBSERVED", "state_date": "2026-09-26", "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b", "research_only": true, "explanation": {"serve_a": 0.6156619271768973, "serve_b": 0.5550598317408305, "minimum_points": 2911.0, "raw_serve_a": 0.6252658924302038, "raw_serve_b": 0.5449659995275196, "calibration_scale": 0.7540185601505588, "form_beta": 0.0, "a_global_serve": 0.3309259807920939, "a_surface_serve": 0.041467778805512855, "a_global_return": 0.07695156137403401, "a_surface_return": 0.006146877025161113, "b_global_serve": 0.11041006263353777, "b_surface_serve": -0.048975327232842335, "b_global_return": 0.07977941237277754, "b_surface_return": -0.017330944878202168}, "v2_readiness": null}, "experimental": {"status": "ok", "p_a": 0.6137204581221387, "p_b": 0.3862795418778613, "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1", "state_date": "2026-10-10", "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f", "research_only": true, "explanation": {"baseline_p_a": 0.6139863052862555, "dynamic_change_pp": -0.026584716411681697, "serve_a": 0.6098528052371138, "serve_b": 0.5710138597279854, "elo_weight": 0.528792629340893, "a_serve_logit_shift": 0.00036524693541093047, "a_return_logit_shift": -0.0005056988756882324, "b_serve_logit_shift": 0.00029314689056105387, "b_return_logit_shift": 4.671187837367815e-05, "a_effective_serve_points": 116.08980381400404, "a_effective_return_points": 111.41069081453358, "b_effective_serve_points": 19.782120255231817, "b_effective_return_points": 18.644490336400594}, "v2_readiness": {"version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1", "status": "research_only", "registered_prediction_unchanged": true, "baseline_p_a": 0.6137204581221387, "candidate_delta_pp": null, "uncalibrated_diagnostic_only": true, "observed_feature_measures": {"style": {"a": 0.17147211, "b": 0.09439465, "effective_n": 198, "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b", "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"}}, "verified_features": ["style"], "missing_features": {"surface": "MISSING_OR_UNVERIFIED", "indoor": "MISSING_OR_UNVERIFIED", "h2h": "MISSING_OR_UNVERIFIED", "fatigue": "MISSING_OR_UNVERIFIED", "injury": "MISSING_OR_UNVERIFIED", "weather": "MISSING_OR_UNVERIFIED", "physical": "MISSING_OR_UNVERIFIED"}, "evidence_digest": "c7691e08a9714ed89e64acc0f9fd7ea4ac6e8e7393f2702ad907e58014b0a417", "eligible_for_promotion": false, "court_enclosure": "Outdoor", "history_readiness": {"status": "HISTORICAL_DATE_PROXY_21D_EMBARGO", "archive_sources": 8, "player_a_archive_matches": 45, "player_b_archive_matches": 3, "serve_reliance_style_proxy": {"a": 0.1715, "b": 0.0944}, "h2h_completed_archive_matches": 0}, "physical_traits": {"status": "DESCRIPTIVE_NOT_PREDICTIVE", "players": {"a": {"handedness": "R", "height_cm": null, "archive_observations": 174}, "b": {"handedness": null, "height_cm": null, "archive_observations": 0}}, "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"}}}}, "wta_blend_shadow": {"status": "ok", "p_a": 0.8448206629852222, "p_b": 0.15517933701477782, "model_id": "WTA_CHAMPION_SRELO_1_0", "state_date": "2026-10-05", "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a", "research_only": true, "explanation": {"serve_a": 0.6308379034046752, "serve_b": 0.5390449465361646, "minimum_points": 2911.0, "sr_p_a": 0.8843199739797579, "elo_p_a": 0.7878900430269038, "elo_weight": 0.409616709295868, "rating_a": 1801.6347003001142, "rating_b": 1573.6728778026325, "without_current_form_p_a": 0.844468814884336}, "v2_readiness": null, "role": "SHADOW", "not_for_action": true, "historical_metrics_citable": false}, "wta_selected": {"role": "SR_CHALLENGER_RESEARCH", "status": "ok", "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW", "research_only": true, "model_id": "WTA_SR02_CORE_OBSERVED", "p_a": 0.7855641477576296, "p_b": 0.21443585224237038, "reason": null}, "court_enclosure": "Outdoor", "devils_advocate": {"status": "partial", "pick": "Joanna Garland", "side": "a", "mean_available_probability": 0.699642, "opponent_probability": 0.300358, "model_spread_pp": 17.184, "missing_models": ["champion"], "flags": ["INCOMPLETE_MODEL_COVERAGE", "HIGH_PROBABILITY_SPREAD"], "reasons": ["Model probabilities differ by at least 10 percentage points.", "One or more models did not return a valid prediction."], "recommendation": "review"}}], "coverage": {"sources": [{"url": "https://www.tennis.com/?date=2026-12-14", "status": "ok", "fetched_at": "2026-12-14T05:42:52.885686+00:00", "sha256": "38355126739909c596302413f3bedda90d8275d57c203bc8737139505c8edc40", "provider": "Tennis.com"}, {"url": "https://www.tennis.com/?date=2026-12-15", "status": "ok", "fetched_at": "2026-12-14T05:42:53.080129+00:00", "sha256": "57e47bc460afd7f361844c8f8b69a54b68743d8c907bf06baaa93e84f3834eb1", "provider": "Tennis.com"}, {"url": "https://www.tennis.com/tournaments", "status": "ok", "fetched_at": "2026-12-14T05:42:53.200428+00:00", "sha256": "3a48dd3d8c9817414b14b0d09d155b8a21f759ccdd51c2772b5029a89907e748", "provider": "Tennis.com"}, {"url": "https://www.tennis.com/tournaments/atp-challenger-blumenau-brazil", "provider": "Tennis.com metadata", "status": "unavailable", "fetched_at": "2026-12-14T05:42:53.294339+00:00"}, {"url": "https://www.tennis.com/tournaments/atp-challenger-guanzate-italy", "provider": "Tennis.com metadata", "status": "unavailable", "fetched_at": "2026-12-14T05:42:53.321527+00:00"}, {"url": "https://www.tennis.com/tournaments/atp-challenger-la-paz-2-bolivia", "provider": "Tennis.com metadata", "status": "unavailable", "fetched_at": "2026-12-14T05:42:53.309332+00:00"}, {"url": "https://www.tennis.com/tournaments/calendar", "provider": "Tennis.com metadata", "status": "unavailable", "fetched_at": "2026-12-14T05:42:53.310369+00:00"}, {"url": "https://www.tennis.com/tournaments/next-gen-atp-finals", "provider": "Tennis.com metadata", "status": "unavailable", "fetched_at": "2026-12-14T05:42:53.375930+00:00"}, {"url": "https://www.tennis.com/tournaments/nonthaburi-4", "status": "ok", "fetched_at": "2026-12-14T05:42:53.387860+00:00", "sha256": "a905a79de17fad4aece4be260a123fba10f2ade2c9b629645f70faec0328a62f", "provider": "Tennis.com"}, {"url": "https://www.tennis.com/tournaments/open-bls-de-limoges", "status": "ok", "fetched_at": "2026-12-14T05:42:53.399758+00:00", "sha256": "d263e0da76feadd5761db89daa61629e2f6807222b6c3ec730d60c510e95cfc0", "provider": "Tennis.com"}, {"tour": "ATP", "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261214", "status": "ok", "fetched_at": "2026-12-14T05:42:53.592618+00:00", "sha256": "519e22121a4049da01ae214fd16b2f87fd6d991830fb7315f09981989d77a157"}, {"tour": "ATP", "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261215", "status": "ok", "fetched_at": "2026-12-14T05:42:53.563913+00:00", "sha256": "519e22121a4049da01ae214fd16b2f87fd6d991830fb7315f09981989d77a157"}, {"tour": "WTA", "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261214", "status": "ok", "fetched_at": "2026-12-14T05:42:53.544114+00:00", "sha256": "076739db963102e11b4ab972089de16caca04ad0f7ca472989c6451e804d9175"}, {"tour": "WTA", "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261215", "status": "ok", "fetched_at": "2026-12-14T05:42:53.589341+00:00", "sha256": "076739db963102e11b4ab972089de16caca04ad0f7ca472989c6451e804d9175"}], "unknown_tournaments": ["atp-challenger-blumenau-brazil", "atp-challenger-guanzate-italy", "atp-challenger-la-paz-2-bolivia", "calendar", "next-gen-atp-finals"], "identity_diagnostics": {"duplicates_collapsed": 0, "identity_conflicts": 0}, "conflicting_matches": 0, "coverage": "partial", "unavailable_scopes": ["ATP Challenger (manual ledger empty or invalid)", "WTA 125 (manual ledger empty or invalid)"], "manual_challenger": {"status": "manual_only", "accepted": 0, "rejected": 0}, "note": "ATP/WTA main tour from public sources; ATP Challenger and WTA 125 ONLY from manually reviewed ledger. Missing manual fixtures are withheld, never auto-filled.", "metadata_mode": "automatic", "metadata_tournaments": 2, "discovery_capped": false, "model_missing_reasons": {"champion": {"WTA_BLEND_DEMOTED_TO_SHADOW": 6}, "challenger": {"PLAYER_HISTORY_MISSING": 1}, "experimental": {"INSUFFICIENT_PLAYER_HISTORY": 1, "PLAYER_NOT_FOUND_IN_DATASET": 1}}}, "limitations": ["Frozen recovered model states: Champion 2026-10-05; Challenger 2026-09-26; v3.4-A fit 2026-10-10. No automatic retraining.", "Historical point data is pinned to June 2026; experimental result updates extend through October 14. Current fixtures do not imply fully current ratings.", "Research probabilities conditional on match completion. Experimental Matchup Intelligence V2 currently reproduces uncalibrated v3.4-A probabilities; unverified new factors are not included. No automatic promotion.", "Partial fixture coverage. Scheduled times are estimates; refreshes are hourly and can be delayed."], "runtime_manifest_sha256": "75f10c2c2d6aefef24b799a7680821c84652829c4ab5f495ecd2b7607dc6b411"}
+{
+  "schema_version": 2,
+  "generated_at": "2026-12-14T10:44:28.225351+00:00",
+  "expires_at": "2026-12-14T12:14:28.225351+00:00",
+  "prediction_status": "available",
+  "build": {
+    "commit": "8e6b21f0630df3ff9a81477fd069876fcdc9b0c5",
+    "run_id": "49267985155"
+  },
+  "models": [
+    {
+      "id": "champion",
+      "name": "SR-Elo 1.0",
+      "preflight": {
+        "passed": 4,
+        "total": 4
+      },
+      "cloud_status": "verified",
+      "predictions": 0
+    },
+    {
+      "id": "challenger",
+      "name": "SR-GLM 0.2",
+      "preflight": {
+        "passed": 4,
+        "total": 4
+      },
+      "cloud_status": "verified",
+      "predictions": 4
+    },
+    {
+      "id": "experimental",
+      "name": "Matchup Intelligence V2 (v3.4-A baseline)",
+      "preflight": {
+        "passed": 4,
+        "total": 4
+      },
+      "cloud_status": "verified",
+      "predictions": 3
+    }
+  ],
+  "matches": [
+    {
+      "source_match_id": "187591",
+      "tour": "WTA",
+      "regime": "wta125",
+      "tournament": "Open BLS de Limoges",
+      "tournament_key": "limoges",
+      "best_of": 3,
+      "deciding_tiebreak_target": 7,
+      "surface": "Hard",
+      "name_a": "Aneta Laboutkova",
+      "name_b": "Lisa Pigato",
+      "starts_at": "2026-12-14T16:30:00+00:00",
+      "round": "Round 1",
+      "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
+      "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+      "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
+      "results": {
+        "champion": {
+          "status": "unavailable",
+          "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"
+        },
+        "challenger": {
+          "status": "ok",
+          "p_a": 0.22803412773331283,
+          "p_b": 0.7719658722666871,
+          "model_id": "WTA_SR02_CORE_OBSERVED",
+          "state_date": "2026-09-26",
+          "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b",
+          "research_only": true,
+          "explanation": {
+            "serve_a": 0.503379741603228,
+            "serve_b": 0.559056718513791,
+            "minimum_points": 1715,
+            "raw_serve_a": 0.4942532050892469,
+            "raw_serve_b": 0.5680358766258068,
+            "calibration_scale": 0.7540185601505588,
+            "form_beta": 0,
+            "a_global_serve": 0.08759939313284638,
+            "a_surface_serve": -0.017867133585271675,
+            "a_global_return": 0.11392204209637102,
+            "a_surface_return": 0.01800401067772504,
+            "b_global_serve": 0.21354992065940037,
+            "b_surface_serve": -0.00979679219116972,
+            "b_global_return": 0.2628070921131126,
+            "b_surface_return": 0.03192832643521665
+          },
+          "v2_readiness": null
+        },
+        "experimental": {
+          "status": "ok",
+          "p_a": 0.47502226542511367,
+          "p_b": 0.5249777345748863,
+          "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1",
+          "state_date": "2026-10-10",
+          "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f",
+          "research_only": true,
+          "explanation": {
+            "baseline_p_a": 0.47532835094229414,
+            "dynamic_change_pp": -0.03060855171804766,
+            "serve_a": 0.5579159287416859,
+            "serve_b": 0.5681580675871589,
+            "elo_weight": 0.566039455782313,
+            "a_serve_logit_shift": 4.775240371876136e-7,
+            "a_return_logit_shift": 4.88225734492335e-7,
+            "b_serve_logit_shift": 0.0006315199342248121,
+            "b_return_logit_shift": -0.00007914834100694831,
+            "a_effective_serve_points": 4.998361059512408,
+            "a_effective_return_points": 5.113265911455223,
+            "b_effective_serve_points": 103.29169467644901,
+            "b_effective_return_points": 95.23653502679828
+          },
+          "v2_readiness": {
+            "version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1",
+            "status": "research_only",
+            "registered_prediction_unchanged": true,
+            "baseline_p_a": 0.47502226542511367,
+            "candidate_delta_pp": null,
+            "uncalibrated_diagnostic_only": true,
+            "observed_feature_measures": {
+              "surface": {
+                "a": 0.48947436,
+                "b": 0.4335772,
+                "effective_n": 49,
+                "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
+                "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
+              },
+              "style": {
+                "a": 0.14748805,
+                "b": 0.0784002,
+                "effective_n": 87,
+                "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
+                "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
+              }
+            },
+            "verified_features": [
+              "style",
+              "surface"
+            ],
+            "missing_features": {
+              "indoor": "MISSING_OR_UNVERIFIED",
+              "h2h": "MISSING_OR_UNVERIFIED",
+              "fatigue": "MISSING_OR_UNVERIFIED",
+              "injury": "MISSING_OR_UNVERIFIED",
+              "weather": "MISSING_OR_UNVERIFIED",
+              "physical": "MISSING_OR_UNVERIFIED"
+            },
+            "evidence_digest": "6f8c6df2a81c57601368a026d999524dd8ca92e12c56ebbad221911fe0cde2d2",
+            "eligible_for_promotion": false,
+            "court_enclosure": "Outdoor",
+            "history_readiness": {
+              "status": "HISTORICAL_DATE_PROXY_21D_EMBARGO",
+              "archive_sources": 8,
+              "player_a_archive_matches": 1,
+              "player_b_archive_matches": 24,
+              "surface_point_strength": {
+                "a": 0.4895,
+                "b": 0.4336
+              },
+              "serve_reliance_style_proxy": {
+                "a": 0.1475,
+                "b": 0.0784
+              },
+              "h2h_completed_archive_matches": 0
+            },
+            "physical_traits": {
+              "status": "DESCRIPTIVE_NOT_PREDICTIVE",
+              "players": {
+                "a": {
+                  "handedness": "L",
+                  "height_cm": null,
+                  "archive_observations": 111
+                },
+                "b": {
+                  "handedness": "R",
+                  "height_cm": null,
+                  "archive_observations": 187
+                }
+              },
+              "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"
+            }
+          }
+        }
+      },
+      "wta_blend_shadow": {
+        "status": "ok",
+        "p_a": 0.20322360130380407,
+        "p_b": 0.796776398696196,
+        "model_id": "WTA_CHAMPION_SRELO_1_0",
+        "state_date": "2026-10-05",
+        "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a",
+        "research_only": true,
+        "explanation": {
+          "serve_a": 0.4890261867386782,
+          "serve_b": 0.5731601174007268,
+          "minimum_points": 1715,
+          "sr_p_a": 0.13032561627510703,
+          "elo_p_a": 0.2962896655715757,
+          "elo_weight": 0.43923961446901055,
+          "rating_a": 1610.8686266315158,
+          "rating_b": 1761.1395967041256,
+          "without_current_form_p_a": 0.2032236013038038
+        },
+        "v2_readiness": null,
+        "role": "SHADOW",
+        "not_for_action": true,
+        "historical_metrics_citable": false
+      },
+      "wta_selected": {
+        "role": "SR_CHALLENGER_RESEARCH",
+        "status": "ok",
+        "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
+        "research_only": true,
+        "model_id": "WTA_SR02_CORE_OBSERVED",
+        "p_a": 0.22803412773331283,
+        "p_b": 0.7719658722666871,
+        "reason": null
+      },
+      "court_enclosure": "Outdoor",
+      "devils_advocate": {
+        "status": "partial",
+        "pick": "Lisa Pigato",
+        "side": "b",
+        "mean_available_probability": 0.648472,
+        "opponent_probability": 0.351528,
+        "model_spread_pp": 24.699,
+        "missing_models": [
+          "champion"
+        ],
+        "flags": [
+          "INCOMPLETE_MODEL_COVERAGE",
+          "HIGH_PROBABILITY_SPREAD"
+        ],
+        "reasons": [
+          "Model probabilities differ by at least 10 percentage points.",
+          "One or more models did not return a valid prediction."
+        ],
+        "recommendation": "review"
+      }
+    },
+    {
+      "source_match_id": "187597",
+      "tour": "WTA",
+      "regime": "wta125",
+      "tournament": "Open BLS de Limoges",
+      "tournament_key": "limoges",
+      "best_of": 3,
+      "deciding_tiebreak_target": 7,
+      "surface": "Hard",
+      "name_a": "Liv Boulard",
+      "name_b": "Mariam Bolkvadze",
+      "starts_at": "2026-12-14T15:00:00+00:00",
+      "round": "Round 1",
+      "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
+      "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+      "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
+      "results": {
+        "champion": {
+          "status": "unavailable",
+          "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"
+        },
+        "challenger": {
+          "status": "ok",
+          "p_a": 0.14711753921277104,
+          "p_b": 0.852882460787229,
+          "model_id": "WTA_SR02_CORE_OBSERVED",
+          "state_date": "2026-09-26",
+          "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b",
+          "research_only": true,
+          "explanation": {
+            "serve_a": 0.48807070400182323,
+            "serve_b": 0.5664276533065199,
+            "minimum_points": 948,
+            "raw_serve_a": 0.47524281121907,
+            "raw_serve_b": 0.5790011237710287,
+            "calibration_scale": 0.7540185601505588,
+            "form_beta": 0,
+            "a_global_serve": 0.012110660747653027,
+            "a_surface_serve": -0.012454627637035136,
+            "a_global_return": -0.03493135522757238,
+            "a_surface_return": -0.0023282410907046447,
+            "b_global_serve": 0.03142146216409181,
+            "b_surface_serve": 0.04797822852699919,
+            "b_global_return": 0.22720955470575838,
+            "b_surface_return": 0.07357124856703946
+          },
+          "v2_readiness": null
+        },
+        "experimental": {
+          "status": "unavailable",
+          "reason": "INSUFFICIENT_PLAYER_HISTORY"
+        }
+      },
+      "wta_blend_shadow": {
+        "status": "ok",
+        "p_a": 0.08897176744111855,
+        "p_b": 0.9110282325588814,
+        "model_id": "WTA_CHAMPION_SRELO_1_0",
+        "state_date": "2026-10-05",
+        "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a",
+        "research_only": true,
+        "explanation": {
+          "serve_a": 0.46790765482731067,
+          "serve_b": 0.5861593170327843,
+          "minimum_points": 948,
+          "sr_p_a": 0.0571604778786224,
+          "elo_p_a": 0.1237976572502624,
+          "elo_weight": 0.47738049332914284,
+          "rating_a": 1452.9986183324927,
+          "rating_b": 1792.9554118834578,
+          "without_current_form_p_a": 0.08897176744111848
+        },
+        "v2_readiness": null,
+        "role": "SHADOW",
+        "not_for_action": true,
+        "historical_metrics_citable": false
+      },
+      "wta_selected": {
+        "role": "SR_CHALLENGER_RESEARCH",
+        "status": "ok",
+        "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
+        "research_only": true,
+        "model_id": "WTA_SR02_CORE_OBSERVED",
+        "p_a": 0.14711753921277104,
+        "p_b": 0.852882460787229,
+        "reason": null
+      },
+      "court_enclosure": "Outdoor",
+      "devils_advocate": {
+        "status": "partial",
+        "pick": "Mariam Bolkvadze",
+        "side": "b",
+        "mean_available_probability": 0.852882,
+        "opponent_probability": 0.147118,
+        "model_spread_pp": 0,
+        "missing_models": [
+          "champion",
+          "experimental"
+        ],
+        "flags": [
+          "INCOMPLETE_MODEL_COVERAGE"
+        ],
+        "reasons": [
+          "One or more models did not return a valid prediction."
+        ],
+        "recommendation": "review"
+      }
+    },
+    {
+      "source_match_id": "187601",
+      "tour": "WTA",
+      "regime": "wta125",
+      "tournament": "Open BLS de Limoges",
+      "tournament_key": "limoges",
+      "best_of": 3,
+      "deciding_tiebreak_target": 7,
+      "surface": "Hard",
+      "name_a": "Jenny Lim",
+      "name_b": "Lucrezia Stefanini",
+      "starts_at": "2026-12-14T12:00:00+00:00",
+      "round": "Round 1",
+      "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
+      "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+      "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
+      "results": {
+        "champion": {
+          "status": "unavailable",
+          "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"
+        },
+        "challenger": {
+          "status": "ok",
+          "p_a": 0.42156945392409867,
+          "p_b": 0.5784305460759014,
+          "model_id": "WTA_SR02_CORE_OBSERVED",
+          "state_date": "2026-09-26",
+          "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b",
+          "research_only": true,
+          "explanation": {
+            "serve_a": 0.5165921516593451,
+            "serve_b": 0.5313358293970918,
+            "minimum_points": 3980,
+            "raw_serve_a": 0.5141838307968287,
+            "raw_serve_b": 0.5337362260487322,
+            "calibration_scale": 0.7540185601505588,
+            "form_beta": 0,
+            "a_global_serve": 0.1450748364101803,
+            "a_surface_serve": 0.0314120662619889,
+            "a_global_return": 0.08738550505810362,
+            "a_surface_return": 0.026260379319373868,
+            "b_global_serve": 0.009419066686071963,
+            "b_surface_serve": 0.03736209633988026,
+            "b_global_return": 0.27617448508841463,
+            "b_surface_return": 0.04557683533647316
+          },
+          "v2_readiness": null
+        },
+        "experimental": {
+          "status": "ok",
+          "p_a": 0.3827919338465958,
+          "p_b": 0.6172080661534042,
+          "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1",
+          "state_date": "2026-10-10",
+          "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f",
+          "research_only": true,
+          "explanation": {
+            "baseline_p_a": 0.38061373584544933,
+            "dynamic_change_pp": 0.2178198001146492,
+            "serve_a": 0.4970123939399933,
+            "serve_b": 0.5451226526082474,
+            "elo_weight": 0.5180847027388109,
+            "a_serve_logit_shift": -2.8435770097388854e-8,
+            "a_return_logit_shift": -6.318171099775622e-7,
+            "b_serve_logit_shift": -0.0028103081668624293,
+            "b_return_logit_shift": -0.0014048411541676526,
+            "a_effective_serve_points": 1.8387437619155946,
+            "a_effective_return_points": 1.6809498027155672,
+            "b_effective_serve_points": 147.94912473754093,
+            "b_effective_return_points": 133.2928374884086
+          },
+          "v2_readiness": {
+            "version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1",
+            "status": "research_only",
+            "registered_prediction_unchanged": true,
+            "baseline_p_a": 0.3827919338465958,
+            "candidate_delta_pp": null,
+            "uncalibrated_diagnostic_only": true,
+            "observed_feature_measures": {
+              "style": {
+                "a": 0.10863052,
+                "b": 0.038306,
+                "effective_n": 230,
+                "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
+                "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
+              }
+            },
+            "verified_features": [
+              "style"
+            ],
+            "missing_features": {
+              "surface": "MISSING_OR_UNVERIFIED",
+              "indoor": "MISSING_OR_UNVERIFIED",
+              "h2h": "MISSING_OR_UNVERIFIED",
+              "fatigue": "MISSING_OR_UNVERIFIED",
+              "injury": "MISSING_OR_UNVERIFIED",
+              "weather": "MISSING_OR_UNVERIFIED",
+              "physical": "MISSING_OR_UNVERIFIED"
+            },
+            "evidence_digest": "c94ce0248c1e9014f3059fcbbea81ec5b7eae25206f7210fe91b4bfca8e5c2d7",
+            "eligible_for_promotion": false,
+            "court_enclosure": "Outdoor",
+            "history_readiness": {
+              "status": "HISTORICAL_DATE_PROXY_21D_EMBARGO",
+              "archive_sources": 8,
+              "player_a_archive_matches": 4,
+              "player_b_archive_matches": 126,
+              "serve_reliance_style_proxy": {
+                "a": 0.1086,
+                "b": 0.0383
+              },
+              "h2h_completed_archive_matches": 0
+            },
+            "physical_traits": {
+              "status": "DESCRIPTIVE_NOT_PREDICTIVE",
+              "players": {
+                "a": {
+                  "handedness": null,
+                  "height_cm": null,
+                  "archive_observations": 0
+                },
+                "b": {
+                  "handedness": "R",
+                  "height_cm": null,
+                  "archive_observations": 208
+                }
+              },
+              "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"
+            }
+          }
+        }
+      },
+      "wta_blend_shadow": {
+        "status": "ok",
+        "p_a": 0.4106271732359593,
+        "p_b": 0.5893728267640407,
+        "model_id": "WTA_CHAMPION_SRELO_1_0",
+        "state_date": "2026-10-05",
+        "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a",
+        "research_only": true,
+        "explanation": {
+          "serve_a": 0.5127053138368766,
+          "serve_b": 0.5352087796874696,
+          "minimum_points": 3980,
+          "sr_p_a": 0.38132694747705187,
+          "elo_p_a": 0.4554706131311979,
+          "elo_weight": 0.3951817798648173,
+          "rating_a": 1683.4166086747102,
+          "rating_b": 1714.4409930232587,
+          "without_current_form_p_a": 0.41123567288171237
+        },
+        "v2_readiness": null,
+        "role": "SHADOW",
+        "not_for_action": true,
+        "historical_metrics_citable": false
+      },
+      "wta_selected": {
+        "role": "SR_CHALLENGER_RESEARCH",
+        "status": "ok",
+        "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
+        "research_only": true,
+        "model_id": "WTA_SR02_CORE_OBSERVED",
+        "p_a": 0.42156945392409867,
+        "p_b": 0.5784305460759014,
+        "reason": null
+      },
+      "court_enclosure": "Outdoor",
+      "devils_advocate": {
+        "status": "partial",
+        "pick": "Lucrezia Stefanini",
+        "side": "b",
+        "mean_available_probability": 0.597819,
+        "opponent_probability": 0.402181,
+        "model_spread_pp": 3.878,
+        "missing_models": [
+          "champion"
+        ],
+        "flags": [
+          "INCOMPLETE_MODEL_COVERAGE",
+          "FRAGILE_FAVORITE"
+        ],
+        "reasons": [
+          "The mean probability is below 60%, so the opponent has substantial modeled upset probability.",
+          "One or more models did not return a valid prediction."
+        ],
+        "recommendation": "review"
+      }
+    },
+    {
+      "source_match_id": "187602",
+      "tour": "WTA",
+      "regime": "wta125",
+      "tournament": "Open BLS de Limoges",
+      "tournament_key": "limoges",
+      "best_of": 3,
+      "deciding_tiebreak_target": 7,
+      "surface": "Hard",
+      "name_a": "Aneta Kucmova",
+      "name_b": "Berfu Cengiz",
+      "starts_at": "2026-12-14T18:00:00+00:00",
+      "round": "Round 1",
+      "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
+      "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+      "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
+      "results": {
+        "champion": {
+          "status": "unavailable",
+          "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"
+        },
+        "challenger": {
+          "status": "unavailable",
+          "reason": "PLAYER_HISTORY_MISSING"
+        },
+        "experimental": {
+          "status": "unavailable",
+          "reason": "PLAYER_NOT_FOUND_IN_DATASET"
+        }
+      },
+      "wta_blend_shadow": {
+        "status": "unavailable",
+        "reason": "PLAYER_HISTORY_MISSING",
+        "role": "SHADOW",
+        "not_for_action": true,
+        "historical_metrics_citable": false
+      },
+      "wta_selected": {
+        "role": "NO_FORECAST",
+        "status": "unavailable",
+        "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
+        "research_only": true,
+        "model_id": null,
+        "p_a": null,
+        "p_b": null,
+        "reason": "PLAYER_HISTORY_MISSING"
+      },
+      "court_enclosure": "Outdoor",
+      "devils_advocate": {
+        "status": "unavailable",
+        "missing_models": [
+          "champion",
+          "challenger",
+          "experimental"
+        ],
+        "flags": [
+          "NO_MODEL_PROBABILITIES"
+        ],
+        "recommendation": "withhold"
+      }
+    },
+    {
+      "source_match_id": "187603",
+      "tour": "WTA",
+      "regime": "wta125",
+      "tournament": "Open BLS de Limoges",
+      "tournament_key": "limoges",
+      "best_of": 3,
+      "deciding_tiebreak_target": 7,
+      "surface": "Hard",
+      "name_a": "Joanna Garland",
+      "name_b": "Lucie Nguyen Tan",
+      "starts_at": "2026-12-14T13:30:00+00:00",
+      "round": "Round 1",
+      "event_source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard",
+      "surface_source": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+      "format_source": "https://www.wtatennis.com/news/3043764/tennis-explained-learn-the-game",
+      "results": {
+        "champion": {
+          "status": "unavailable",
+          "reason": "WTA_BLEND_DEMOTED_TO_SHADOW"
+        },
+        "challenger": {
+          "status": "ok",
+          "p_a": 0.7855641477576296,
+          "p_b": 0.21443585224237038,
+          "model_id": "WTA_SR02_CORE_OBSERVED",
+          "state_date": "2026-09-26",
+          "artifact_sha256": "b49ade0de4f2676eeb2c93db3a9558b3272cd787b679c1b9750884a935543b6b",
+          "research_only": true,
+          "explanation": {
+            "serve_a": 0.6156619271768973,
+            "serve_b": 0.5550598317408305,
+            "minimum_points": 2911,
+            "raw_serve_a": 0.6252658924302038,
+            "raw_serve_b": 0.5449659995275196,
+            "calibration_scale": 0.7540185601505588,
+            "form_beta": 0,
+            "a_global_serve": 0.3309259807920939,
+            "a_surface_serve": 0.041467778805512855,
+            "a_global_return": 0.07695156137403401,
+            "a_surface_return": 0.006146877025161113,
+            "b_global_serve": 0.11041006263353777,
+            "b_surface_serve": -0.048975327232842335,
+            "b_global_return": 0.07977941237277754,
+            "b_surface_return": -0.017330944878202168
+          },
+          "v2_readiness": null
+        },
+        "experimental": {
+          "status": "ok",
+          "p_a": 0.6137204581221387,
+          "p_b": 0.3862795418778613,
+          "model_id": "EXPERIMENTAL_MATCHUP_INTELLIGENCE_V2_0_1",
+          "state_date": "2026-10-10",
+          "artifact_sha256": "9f0ce28379795fcaaa1f475345f7230c97d0e6e7945db4e5dc6b42f7c8575e3f",
+          "research_only": true,
+          "explanation": {
+            "baseline_p_a": 0.6139863052862555,
+            "dynamic_change_pp": -0.026584716411681697,
+            "serve_a": 0.6098528052371138,
+            "serve_b": 0.5710138597279854,
+            "elo_weight": 0.528792629340893,
+            "a_serve_logit_shift": 0.00036524693541093047,
+            "a_return_logit_shift": -0.0005056988756882324,
+            "b_serve_logit_shift": 0.00029314689056105387,
+            "b_return_logit_shift": 0.00004671187837367815,
+            "a_effective_serve_points": 116.08980381400404,
+            "a_effective_return_points": 111.41069081453358,
+            "b_effective_serve_points": 19.782120255231817,
+            "b_effective_return_points": 18.644490336400594
+          },
+          "v2_readiness": {
+            "version": "MATCHUP_INTELLIGENCE_V2_SHADOW_0_1",
+            "status": "research_only",
+            "registered_prediction_unchanged": true,
+            "baseline_p_a": 0.6137204581221387,
+            "candidate_delta_pp": null,
+            "uncalibrated_diagnostic_only": true,
+            "observed_feature_measures": {
+              "style": {
+                "a": 0.17147211,
+                "b": 0.09439465,
+                "effective_n": 198,
+                "source_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b",
+                "evidence_type": "ARCHIVE_TOURNAMENT_DATE_PROXY"
+              }
+            },
+            "verified_features": [
+              "style"
+            ],
+            "missing_features": {
+              "surface": "MISSING_OR_UNVERIFIED",
+              "indoor": "MISSING_OR_UNVERIFIED",
+              "h2h": "MISSING_OR_UNVERIFIED",
+              "fatigue": "MISSING_OR_UNVERIFIED",
+              "injury": "MISSING_OR_UNVERIFIED",
+              "weather": "MISSING_OR_UNVERIFIED",
+              "physical": "MISSING_OR_UNVERIFIED"
+            },
+            "evidence_digest": "1b721c3f0b188adbfaa8844169734dcd04fe300b859ceb3ced18c4009c8c1463",
+            "eligible_for_promotion": false,
+            "court_enclosure": "Outdoor",
+            "history_readiness": {
+              "status": "HISTORICAL_DATE_PROXY_21D_EMBARGO",
+              "archive_sources": 8,
+              "player_a_archive_matches": 45,
+              "player_b_archive_matches": 3,
+              "serve_reliance_style_proxy": {
+                "a": 0.1715,
+                "b": 0.0944
+              },
+              "h2h_completed_archive_matches": 0
+            },
+            "physical_traits": {
+              "status": "DESCRIPTIVE_NOT_PREDICTIVE",
+              "players": {
+                "a": {
+                  "handedness": "R",
+                  "height_cm": null,
+                  "archive_observations": 174
+                },
+                "b": {
+                  "handedness": null,
+                  "height_cm": null,
+                  "archive_observations": 0
+                }
+              },
+              "source_manifest_sha256": "6b49b40a35af5e5c62db2abc92f7902060d9273473e5b196a9b47d1051a8595b"
+            }
+          }
+        }
+      },
+      "wta_blend_shadow": {
+        "status": "ok",
+        "p_a": 0.8448206629852222,
+        "p_b": 0.15517933701477782,
+        "model_id": "WTA_CHAMPION_SRELO_1_0",
+        "state_date": "2026-10-05",
+        "artifact_sha256": "5d08c6e3c286cde229566848a4d0417d416586aede88bbb9bafae9b21b65a09a",
+        "research_only": true,
+        "explanation": {
+          "serve_a": 0.6308379034046752,
+          "serve_b": 0.5390449465361646,
+          "minimum_points": 2911,
+          "sr_p_a": 0.8843199739797579,
+          "elo_p_a": 0.7878900430269038,
+          "elo_weight": 0.409616709295868,
+          "rating_a": 1801.6347003001142,
+          "rating_b": 1573.6728778026325,
+          "without_current_form_p_a": 0.844468814884336
+        },
+        "v2_readiness": null,
+        "role": "SHADOW",
+        "not_for_action": true,
+        "historical_metrics_citable": false
+      },
+      "wta_selected": {
+        "role": "SR_CHALLENGER_RESEARCH",
+        "status": "ok",
+        "selection_reason": "WTA_BLEND_DEMOTED_TO_SHADOW",
+        "research_only": true,
+        "model_id": "WTA_SR02_CORE_OBSERVED",
+        "p_a": 0.7855641477576296,
+        "p_b": 0.21443585224237038,
+        "reason": null
+      },
+      "court_enclosure": "Outdoor",
+      "devils_advocate": {
+        "status": "partial",
+        "pick": "Joanna Garland",
+        "side": "a",
+        "mean_available_probability": 0.699642,
+        "opponent_probability": 0.300358,
+        "model_spread_pp": 17.184,
+        "missing_models": [
+          "champion"
+        ],
+        "flags": [
+          "INCOMPLETE_MODEL_COVERAGE",
+          "HIGH_PROBABILITY_SPREAD"
+        ],
+        "reasons": [
+          "Model probabilities differ by at least 10 percentage points.",
+          "One or more models did not return a valid prediction."
+        ],
+        "recommendation": "review"
+      }
+    }
+  ],
+  "coverage": {
+    "sources": [
+      {
+        "url": "https://www.tennis.com/?date=2026-12-14",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.726402+00:00",
+        "sha256": "78148b659cf016281064d77ae8bdc650701405900b059316a2a86db3e8caae2d",
+        "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/?date=2026-12-15",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.814050+00:00",
+        "sha256": "58f0b44fcb06aee64bb2bff08e21f2996bfdfbc9fb9bafbfa128c5b751aa4a3b",
+        "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.908465+00:00",
+        "sha256": "3a48dd3d8c9817414b14b0d09d155b8a21f759ccdd51c2772b5029a89907e748",
+        "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-blumenau-brazil",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-14T10:44:27.964400+00:00"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-guanzate-italy",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-14T10:44:27.955318+00:00"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/atp-challenger-la-paz-2-bolivia",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.934021+00:00",
+        "sha256": "bb21c2c037af57bc67e6fc55722b578a4686a490936fcaa225f1fb68a8c4bb6a",
+        "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/calendar",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-14T10:44:27.948532+00:00"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/next-gen-atp-finals",
+        "provider": "Tennis.com metadata",
+        "status": "unavailable",
+        "fetched_at": "2026-12-14T10:44:27.976230+00:00"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/nonthaburi-4",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.980790+00:00",
+        "sha256": "9966850127a6ea3fd3efdc71d957f17fcf03e08c1fd880898bec402b7d70c947",
+        "provider": "Tennis.com"
+      },
+      {
+        "url": "https://www.tennis.com/tournaments/open-bls-de-limoges",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:27.995004+00:00",
+        "sha256": "49e32530090db4e04e128d4cf3ca147a2f2429d9424fb24eb087706a44131b92",
+        "provider": "Tennis.com"
+      },
+      {
+        "tour": "ATP",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261214",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:28.224260+00:00",
+        "sha256": "b35755c781682c04851bd01a6fbd1cbfb674bbc4e4e22d2318e9cbe21494582e"
+      },
+      {
+        "tour": "ATP",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?dates=20261215",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:28.069521+00:00",
+        "sha256": "b35755c781682c04851bd01a6fbd1cbfb674bbc4e4e22d2318e9cbe21494582e"
+      },
+      {
+        "tour": "WTA",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261214",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:28.054547+00:00",
+        "sha256": "a7df1e9a18c18d8f018a26faea6d633513506a158b89e294b7354c7ae477246e"
+      },
+      {
+        "tour": "WTA",
+        "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?dates=20261215",
+        "status": "ok",
+        "fetched_at": "2026-12-14T10:44:28.061988+00:00",
+        "sha256": "a7df1e9a18c18d8f018a26faea6d633513506a158b89e294b7354c7ae477246e"
+      }
+    ],
+    "unknown_tournaments": [
+      "atp-challenger-blumenau-brazil",
+      "atp-challenger-guanzate-italy",
+      "calendar",
+      "next-gen-atp-finals"
+    ],
+    "identity_diagnostics": {
+      "duplicates_collapsed": 0,
+      "identity_conflicts": 0
+    },
+    "conflicting_matches": 0,
+    "coverage": "partial",
+    "unavailable_scopes": [
+      "ATP Challenger (manual ledger empty or invalid)",
+      "WTA 125 (manual ledger empty or invalid)"
+    ],
+    "manual_challenger": {
+      "status": "manual_only",
+      "accepted": 0,
+      "rejected": 0
+    },
+    "note": "ATP/WTA main tour from public sources; ATP Challenger and WTA 125 ONLY from manually reviewed ledger. Missing manual fixtures are withheld, never auto-filled.",
+    "metadata_mode": "automatic",
+    "metadata_tournaments": 3,
+    "discovery_capped": false,
+    "model_missing_reasons": {
+      "champion": {
+        "WTA_BLEND_DEMOTED_TO_SHADOW": 5
+      },
+      "challenger": {
+        "PLAYER_HISTORY_MISSING": 1
+      },
+      "experimental": {
+        "INSUFFICIENT_PLAYER_HISTORY": 1,
+        "PLAYER_NOT_FOUND_IN_DATASET": 1
+      }
+    }
+  },
+  "limitations": [
+    "Frozen recovered model states: Champion 2026-10-05; Challenger 2026-09-26; v3.4-A fit 2026-10-10. No automatic retraining.",
+    "Historical point data is pinned to June 2026; experimental result updates extend through October 14. Current fixtures do not imply fully current ratings.",
+    "Research probabilities conditional on match completion. Experimental Matchup Intelligence V2 currently reproduces uncalibrated v3.4-A probabilities; unverified new factors are not included. No automatic promotion.",
+    "Partial fixture coverage. Scheduled times are estimates; refreshes are hourly and can be delayed."
+  ],
+  "runtime_manifest_sha256": "75f10c2c2d6aefef24b799a7680821c84652829c4ab5f495ecd2b7607dc6b411"
+}
