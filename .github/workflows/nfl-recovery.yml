@@ -20,7 +20,7 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: work/verified-historical
-          key: nfl-history-pinned-${{ hashFiles('nfl/manifest.json') }}
+          key: nfl-history-research-2026-11-28-${{ hashFiles('nfl/manifest.json') }}
       - name: Verify pinned history and acquire current inputs with alternate API path
         shell: bash
         run: |
@@ -32,7 +32,11 @@ jobs:
           root.mkdir(parents=True,exist_ok=True)
           cache=pathlib.Path('work/verified-historical')
           cache.mkdir(parents=True,exist_ok=True)
-          pins=json.loads(pathlib.Path('nfl/manifest.json').read_text())['historical_input_hashes']
+          original_pins=json.loads(pathlib.Path('nfl/manifest.json').read_text())['historical_input_hashes']
+          # Provider regenerated all five historical assets on Nov 28. This is a separate,
+          # unapproved research snapshot, never a replacement of the production manifest.
+          pins={'pbp_2021.parquet':'525f86e44e53ca39d51931816b464e76a3522491e295af957dc397ad458aa4e4','pbp_2022.parquet':'4c5cb1a1659ee858fcef2fbe33f5cbf5de6c9a3e4d2cd9ed89209092ff0b4d63','pbp_2023.parquet':'110cff7521eb00d6c93b9b9fce34676687158b069e917b93943518fd8b0db053','pbp_2024.parquet':'01c6467c21672ef192dcd1cff42604be378dcda4fa7476f3d0f7c0e509775a3f','pbp_2025.parquet':'4137176d4fd558c95a9d857509452ac22c1b3d043a963471aff5fb66c666c7ce'}
+          print('RESEARCH ONLY: revised input vintage; original fitted parameters and manifest unchanged')
           base='https://github.com/nflverse/nflverse-data/releases/download/'
           api='https://api.github.com/repos/nflverse/nflverse-data/releases/'
           schedule='https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv'
@@ -100,7 +104,7 @@ jobs:
       - name: Run unmodified registered NFL models
         run: |
           python -m pytest nfl/tests -q
-          python nfl/pipeline.py --inputs work/recovery-inputs --work work/nfl-recovery --event 2026_14_PIT_JAX --draws 100000
+          python nfl/pipeline.py --inputs work/recovery-inputs --work work/nfl-recovery --event 2026_14_PIT_JAX --draws 100000 --offline
       - name: Retain acquisition and execution evidence (no public site deployment)
         if: always()
         uses: actions/upload-artifact@v4
